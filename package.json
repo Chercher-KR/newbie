@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "lucide-react": "^1.16.0",
-    "pdfjs-dist": "^3.11.174"
+    "pdfjs-dist": "^6.2.108"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.2.1",
